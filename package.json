@@ -1,0 +1,22 @@
+{
+  "name": "odev-teslim",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Öğrencilerin fotoğraf, PDF ve bağlantı ile ödev teslim ettiği, öğretmenin PIN ile yönettiği web uygulaması.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test --test-isolation=none tests/validation.test.js tests/auth.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
